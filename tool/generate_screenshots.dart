@@ -179,7 +179,7 @@ void main() {
 /// shape the demo script uses.
 PracticeSummary _report() {
   return parseEvaluation({
-    'overall_score': 71,
+    'overall_score': 69,
     'clarity': 64,
     'empathy': 88,
     'directness': 58,
